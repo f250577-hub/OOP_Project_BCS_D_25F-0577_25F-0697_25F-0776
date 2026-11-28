@@ -1,0 +1,34 @@
+# Visual Studio generated folders
+.vs/
+x64/
+x86/
+Debug/
+Release/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.dll
+*.lib
+*.tlog
+*.recipe
+*.log
+
+# Visual Studio user settings
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Temporary files
+*.tmp
+*.bak
+New Text Document.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
